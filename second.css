@@ -6,3 +6,16 @@ h1{
     font-family: 'Gill Sans';
     text-align: center;
 }
+
+/* padding sınırlar içerisinde uzaklıkları yarlar margin ise sınırların dışında uzaklıkları ayarlar*/
+#alperen{
+    border: 7px solid blue;
+    padding: 50px;
+    margin: 150px;
+}
+
+#cengiz{
+    border: 7px dotted red;
+    padding: 50px;
+    margin: 150px;
+}
