@@ -13,6 +13,14 @@ p{
     background-color: aqua;
 }
 
+.firstDiv{
+    background-color: chartreuse;
+}
+
+#myParagraph{
+    background-color: antiquewhite;
+}
+
 div{
     background-color: aquamarine;
 }
