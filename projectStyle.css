@@ -1,0 +1,22 @@
+h2{
+    color: blue;
+    background-color: bisque;
+}
+
+h3{
+    color: bisque;
+    background-color: blue;
+}
+
+p{
+    color: chocolate;
+    background-color: aqua;
+}
+
+div{
+    background-color: aquamarine;
+}
+
+span{
+    background-color:black;
+}
